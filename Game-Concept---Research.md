@@ -15,5 +15,5 @@ The first game I'm looking at is Stardew Valley and how the 3 feature that I wil
 The developer uses a difference in sprite colour to indicate a change between day and night within the in-game world, so moving forward I will need to have a background that can change from day to noon and then night or set up 2D lighting that changes within Unity.
 
 ### Main Menu
-![image](https://github.com/user-attachments/assets/aa4a36bd-8f53-4be7-aafd-8de7596b4e4d)
-
+![image](https://github.com/user-attachments/assets/a0d99f9c-d697-4b77-a57f-648ebb464fa7)
+The Main Menu features a New save, Load Save, Option and Exit button. These features are key for the creation of the main menu as its the UI the player will interact wit too start the game.
